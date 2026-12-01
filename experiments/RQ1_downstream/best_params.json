@@ -1,0 +1,38 @@
+{
+ "compas": {
+  "AdaBoost": {"n_estimators": 100},
+  "MLP": {"alpha": 0.0001, "hidden_layer_sizes": [100], "max_iter": 100},
+  "RandomForest": {"max_depth": 16, "min_samples_leaf": 2, "min_samples_split": 2, "n_jobs": -1},
+  "XGBoost": {"gamma": 1.0, "max_depth": 5, "min_child_weight": 10, "n_estimators": 50, "nthread": -1, "tree_method": "hist"}
+ },
+ "twins": {
+  "AdaBoost": {"n_estimators": 100},
+  "MLP": {"alpha": 0.001, "hidden_layer_sizes": [100, 100], "max_iter": 50},
+  "RandomForest": {"max_depth": null, "min_samples_leaf": 1, "min_samples_split": 4, "n_jobs": -1},
+  "XGBoost": {"gamma": 0.0, "max_depth": 10, "min_child_weight": 1, "n_estimators": 100, "nthread": -1, "tree_method": "hist"}
+ },
+ "adult": {
+  "AdaBoost": {"n_estimators": 100},
+  "MLP": {"alpha": 0.001, "hidden_layer_sizes": [200], "max_iter": 50},
+  "RandomForest": {"max_depth": null, "min_samples_leaf": 1, "min_samples_split": 8, "n_jobs": -1},
+  "XGBoost": {"gamma": 1.0, "max_depth": 5, "min_child_weight": 10, "n_estimators": 50, "nthread": -1, "tree_method": "hist"}
+ },
+ "stackoverflow": {
+  "AdaBoost": {"n_estimators": 50},
+  "MLP": {"alpha": 0.0001, "hidden_layer_sizes": [100, 100], "max_iter": 100},
+  "RandomForest": {"max_depth": 8, "min_samples_leaf": 8, "min_samples_split": 2, "n_jobs": -1},
+  "XGBoost": {"gamma": 0.0, "max_depth": 5, "min_child_weight": 10, "n_estimators": 10, "nthread": -1, "tree_method": "hist"}
+ },
+ "acs": {
+  "AdaBoost": {"n_estimators": 10},
+  "MLP": {"alpha": 0.001, "hidden_layer_sizes": [100], "max_iter": 100},
+  "RandomForest": {"max_depth": 16, "min_samples_leaf": 8, "min_samples_split": 4, "n_jobs": -1},
+  "XGBoost": {"gamma": 0.0, "max_depth": 5, "min_child_weight": 1, "n_estimators": 100, "nthread": -1, "tree_method": "hist"}
+ },
+ "german_credit": {
+  "AdaBoost": {"n_estimators": 50},
+  "MLP": {"alpha": 0.001, "hidden_layer_sizes": [100], "max_iter": 100},
+  "RandomForest": {"max_depth": 16, "min_samples_leaf": 1, "min_samples_split": 2, "n_jobs": -1},
+  "XGBoost": {"gamma": 0.0, "max_depth": 10, "min_child_weight": 10, "n_estimators": 100, "nthread": -1, "tree_method": "hist"}
+ }
+}

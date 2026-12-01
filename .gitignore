@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+__MACOSX/
+._*
+
+# Caches and environments
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+
+# Generated at run time: diffusion checkpoints, sampled candidate pools, figures, run outputs
+ATE-Guided-Tabsyn/tabsyn/ckpt/
+ATE-Guided-Tabsyn/synthetic/
+final_figures/out/
+output/
+
+# Local outputs of the experiment scripts
+experiments/*/runs/
+datasets/*_latent*/

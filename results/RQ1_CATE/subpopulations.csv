@@ -1,0 +1,11 @@
+dataset,subpopulation,share_before_pct,share_after_pct,share_of_inserted_pct
+compas,"White non-females, misdemeanor charged, average jail time",6.34,6.45,20.5
+compas,"White non-females, felony charged, average jail time",10.0,10.1,30.3
+compas,"White non-females, misdemeanor charged, high jail time",1.43,1.52,15.3
+compas,"White females, felony charged, average jail time",2.50,2.56,14.0
+compas,"White non-females, misdemeanor charged, low jail time",1.79,1.83,7.9
+adult,Married White females with high education,1.23,1.93,43.2
+adult,Married White females with med-low education,0.83,1.02,12.2
+adult,Married White females with med-high education,0.45,0.62,10.7
+adult,Married non-White females with high education,0.22,0.36,8.2
+adult,Married non-White females with med-low education,0.16,0.21,2.8

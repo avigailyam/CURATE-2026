@@ -1,0 +1,241 @@
+{
+    "name": "stackoverflow",
+    "task_type": "regression",
+    "header": "infer",
+    "column_names": [
+        "Hobby",
+        "Country",
+        "Student",
+        "FormalEducation",
+        "UndergradMajor",
+        "DevType",
+        "YearsCoding",
+        "HoursComputer",
+        "Exercise",
+        "Gender",
+        "SexualOrientation",
+        "EducationParents",
+        "RaceEthnicity",
+        "Dependents",
+        "Continent",
+        "Age",
+        "ConvertedSalary",
+        "HDI",
+        "GDP",
+        "GINI"
+    ],
+    "num_col_idx": [
+        17,
+        18,
+        19
+    ],
+    "cat_col_idx": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+    ],
+    "target_col_idx": [
+        16
+    ],
+    "file_type": "csv",
+    "data_path": "datasets/stackoverflow/stackoverflow.csv",
+    "test_path": null,
+    "ate_config": {
+        "treatment": "FormalEducation",
+        "outcome": "ConvertedSalary",
+        "confounders": [
+            "Continent",
+            "Gender",
+            "RaceEthnicity"
+        ],
+        "categorical_confounders": [],
+        "treatment_binarize": {
+            "1": 1,
+            "0": 0
+        }
+    },
+    "column_info": {
+        "17": {},
+        "type": "numerical",
+        "max": 2000000.0,
+        "min": 0.0,
+        "18": {},
+        "19": {},
+        "0": {},
+        "categorizes": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+        ],
+        "1": {},
+        "2": {},
+        "3": {},
+        "4": {},
+        "5": {},
+        "6": {},
+        "7": {},
+        "8": {},
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {}
+    },
+    "train_num": 34281,
+    "test_num": 3809,
+    "idx_mapping": {
+        "0": 3,
+        "1": 4,
+        "2": 5,
+        "3": 6,
+        "4": 7,
+        "5": 8,
+        "6": 9,
+        "7": 10,
+        "8": 11,
+        "9": 12,
+        "10": 13,
+        "11": 14,
+        "12": 15,
+        "13": 16,
+        "14": 17,
+        "15": 18,
+        "16": 19,
+        "17": 0,
+        "18": 1,
+        "19": 2
+    },
+    "inverse_idx_mapping": {
+        "3": 0,
+        "4": 1,
+        "5": 2,
+        "6": 3,
+        "7": 4,
+        "8": 5,
+        "9": 6,
+        "10": 7,
+        "11": 8,
+        "12": 9,
+        "13": 10,
+        "14": 11,
+        "15": 12,
+        "16": 13,
+        "17": 14,
+        "18": 15,
+        "19": 16,
+        "0": 17,
+        "1": 18,
+        "2": 19
+    },
+    "idx_name_mapping": {
+        "0": "Hobby",
+        "1": "Country",
+        "2": "Student",
+        "3": "FormalEducation",
+        "4": "UndergradMajor",
+        "5": "DevType",
+        "6": "YearsCoding",
+        "7": "HoursComputer",
+        "8": "Exercise",
+        "9": "Gender",
+        "10": "SexualOrientation",
+        "11": "EducationParents",
+        "12": "RaceEthnicity",
+        "13": "Dependents",
+        "14": "Continent",
+        "15": "Age",
+        "16": "ConvertedSalary",
+        "17": "HDI",
+        "18": "GDP",
+        "19": "GINI"
+    },
+    "metadata": {
+        "columns": {
+            "17": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "18": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "19": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "0": {
+                "sdtype": "categorical"
+            },
+            "1": {
+                "sdtype": "categorical"
+            },
+            "2": {
+                "sdtype": "categorical"
+            },
+            "3": {
+                "sdtype": "categorical"
+            },
+            "4": {
+                "sdtype": "categorical"
+            },
+            "5": {
+                "sdtype": "categorical"
+            },
+            "6": {
+                "sdtype": "categorical"
+            },
+            "7": {
+                "sdtype": "categorical"
+            },
+            "8": {
+                "sdtype": "categorical"
+            },
+            "9": {
+                "sdtype": "categorical"
+            },
+            "10": {
+                "sdtype": "categorical"
+            },
+            "11": {
+                "sdtype": "categorical"
+            },
+            "12": {
+                "sdtype": "categorical"
+            },
+            "13": {
+                "sdtype": "categorical"
+            },
+            "14": {
+                "sdtype": "categorical"
+            },
+            "15": {
+                "sdtype": "categorical"
+            },
+            "16": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            }
+        }
+    }
+}

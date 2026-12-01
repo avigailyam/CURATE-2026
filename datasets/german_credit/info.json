@@ -1,0 +1,254 @@
+{
+    "name": "german_credit",
+    "task_type": "binclass",
+    "header": "infer",
+    "column_names": [
+        "status",
+        "credit_history",
+        "purpose",
+        "savings",
+        "employment_duration",
+        "installment_rate",
+        "other_debtors",
+        "present_residence",
+        "property",
+        "other_installment_plans",
+        "number_credits",
+        "job",
+        "people_liable",
+        "foreign_worker",
+        "duration",
+        "age",
+        "amount",
+        "credit_risk",
+        "gender",
+        "personal_status",
+        "housing"
+    ],
+    "num_col_idx": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20
+    ],
+    "cat_col_idx": [],
+    "target_col_idx": [
+        17
+    ],
+    "file_type": "csv",
+    "data_path": "datasets/german_credit/german_credit.csv",
+    "test_path": null,
+    "ate_config": {
+        "treatment": "housing",
+        "outcome": "credit_risk",
+        "confounders": [
+            "personal_status",
+            "age"
+        ],
+        "categorical_confounders": []
+    },
+    "column_info": {
+        "0": {},
+        "type": "categorical",
+        "max": 1.0,
+        "min": 0.0,
+        "1": {},
+        "2": {},
+        "3": {},
+        "4": {},
+        "5": {},
+        "6": {},
+        "7": {},
+        "8": {},
+        "9": {},
+        "10": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "14": {},
+        "15": {},
+        "16": {},
+        "18": {},
+        "19": {},
+        "20": {},
+        "17": {},
+        "categorizes": [
+            0,
+            1
+        ]
+    },
+    "train_num": 900,
+    "test_num": 100,
+    "idx_mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15,
+        "16": 16,
+        "17": 20,
+        "18": 17,
+        "19": 18,
+        "20": 19
+    },
+    "inverse_idx_mapping": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3,
+        "4": 4,
+        "5": 5,
+        "6": 6,
+        "7": 7,
+        "8": 8,
+        "9": 9,
+        "10": 10,
+        "11": 11,
+        "12": 12,
+        "13": 13,
+        "14": 14,
+        "15": 15,
+        "16": 16,
+        "20": 17,
+        "17": 18,
+        "18": 19,
+        "19": 20
+    },
+    "idx_name_mapping": {
+        "0": "status",
+        "1": "credit_history",
+        "2": "purpose",
+        "3": "savings",
+        "4": "employment_duration",
+        "5": "installment_rate",
+        "6": "other_debtors",
+        "7": "present_residence",
+        "8": "property",
+        "9": "other_installment_plans",
+        "10": "number_credits",
+        "11": "job",
+        "12": "people_liable",
+        "13": "foreign_worker",
+        "14": "duration",
+        "15": "age",
+        "16": "amount",
+        "17": "credit_risk",
+        "18": "gender",
+        "19": "personal_status",
+        "20": "housing"
+    },
+    "metadata": {
+        "columns": {
+            "0": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "1": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "2": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "3": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "4": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "5": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "6": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "7": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "8": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "9": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "10": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "11": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "12": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "13": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "14": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "15": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "16": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "18": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "19": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "20": {
+                "sdtype": "numerical",
+                "computer_representation": "Float"
+            },
+            "17": {
+                "sdtype": "categorical"
+            }
+        }
+    }
+}

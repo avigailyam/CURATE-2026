@@ -1,0 +1,7 @@
+dataset,method,m_value
+compas,curate,1.35
+twins,curate,1.41
+adult,curate,2.00
+stackoverflow,curate,1.31
+acs,curate,1.57
+german_credit,curate,1.19

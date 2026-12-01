@@ -1,0 +1,4 @@
+# Extra packages of some experiment scripts, on top of requirements.txt.
+pyod      # experiments/RQ1_outlier
+econml    # experiments/RQ4_alternative_ATE_estimators
+numba     # experiments/RQ2_optimal_solution
